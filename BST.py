@@ -35,7 +35,7 @@ class BST:
 
 if __name__ == "__main__":
     bst = BST()
-    keys = [50, 30, 20, 40, 70, 60, 80]
+    keys = [50, 30, 20, 40, 70, 60, 80,90]
     for key in keys:
         bst.insert(key)
     print("Inorder traversal:", bst.inorder())
