@@ -22,7 +22,7 @@ class BST:
         return node
 
     def inorder(self):
-        return self._inorder(self.root)
+        return self._inorder(self.root
 
     def _inorder(self, node):
         res = []
